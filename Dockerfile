@@ -25,4 +25,4 @@ RUN npm run build
 EXPOSE 3000
 
 # 9. 서버 실행 명령어
-CMD ["node", "dist/main"]
+CMD ["node", "dist/src/main"]
