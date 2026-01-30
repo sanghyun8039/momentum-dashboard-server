@@ -8,10 +8,13 @@ async function bootstrap() {
 
   // 2. CORS 허용 (Flutter Web 연동을 위해 필수 ⭐)
   // 이걸 안 하면 브라우저가 "보안상 위험해!" 라며 접속을 차단합니다.
-  app.enableCors();
+  app.enableCors({
+    origin: true,
+    credentials: true,
+  });
 
-  // 3. 3000번 포트에서 서버를 켭니다.
-  await app.listen(3000);
+  // 2. 0.0.0.0으로 열기
+  await app.listen(3000, "0.0.0.0");
   console.log(`Application is running on: http://localhost:3000`);
 }
 bootstrap();
