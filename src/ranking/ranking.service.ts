@@ -29,6 +29,10 @@ export class RankingService {
       ...item,
       price: Number(item.price),
       total_score: Number(item.total_score),
+      score_1m: Number(item.score_1m),
+      score_3m: Number(item.score_3m),
+      score_6m: Number(item.score_6m),
+      score_12m: Number(item.score_12m),
     }));
   }
 }
